@@ -1,0 +1,331 @@
+/* ==========================================================================
+   ZEN COFFEE — Admin Dashboard Stylesheet
+   Black Sidebar (#141413) + Warm Cream Canvas (#F7F3EA) + Yellow Active Pill
+   ========================================================================== */
+
+.admin-body {
+  background-color: var(--offwhite);
+}
+
+.admin-shell {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.admin-sidebar {
+  background-color: var(--black);
+  color: var(--white);
+  padding: 1.4rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.admin-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #2E2D2A;
+}
+
+.admin-brand .wordmark {
+  color: var(--cream);
+}
+
+.admin-brand .wordmark-mark {
+  background-color: var(--yellow);
+  color: var(--ink);
+  border-color: var(--cream);
+  box-shadow: 2px 2px 0 var(--cream);
+}
+
+.admin-brand .wordmark-top {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  letter-spacing: 0.12em;
+}
+
+.admin-brand .wordmark-bottom em {
+  color: var(--yellow);
+}
+
+.admin-role-tag {
+  font-size: 0.78rem;
+  color: var(--yellow);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.admin-nav {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.admin-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 42px;
+  padding: 0.5rem 0.9rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+  border-radius: var(--radius-sm);
+  color: #D7D2C8;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.admin-nav-link:hover {
+  background-color: #242422;
+  color: var(--white);
+}
+
+.admin-nav-link.is-active {
+  background-color: var(--yellow);
+  color: var(--black);
+  font-weight: 700;
+}
+
+.admin-sidebar-footer {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid #2E2D2A;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.admin-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.admin-topbar {
+  background-color: var(--white);
+  border-bottom: var(--border-subtle);
+  padding: 1rem clamp(1rem, 3vw, 2rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.admin-topbar-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.4vw, 2.05rem);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.admin-mobile-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background-color: var(--yellow);
+  cursor: pointer;
+}
+
+.admin-content {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  display: grid;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.stat-card {
+  background-color: var(--white);
+  border: var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: 1.15rem 1.25rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.stat-card-top {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.stat-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--yellow-soft);
+  color: var(--black);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stat-label {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.stat-value {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 2.6vw, 2.2rem);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  line-height: 1.05;
+}
+
+.admin-split-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.admin-crud-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.admin-panel-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.admin-thumb {
+  width: 56px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: var(--border-subtle);
+}
+
+/* Smooth Area Chart Container */
+.area-chart-wrap {
+  position: relative;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.area-chart-svg {
+  width: 100%;
+  min-width: 520px;
+  height: auto;
+  display: block;
+}
+
+.admin-body h1,
+.admin-body h2,
+.admin-body h3 {
+  letter-spacing: 0.03em;
+}
+
+.admin-body .panel-box {
+  border: 1.5px solid rgba(23, 21, 19, 0.18);
+}
+
+.admin-body .admin-sidebar .btn-secondary {
+  background-color: rgba(243, 235, 221, 0.08);
+  border-color: rgba(243, 235, 221, 0.3);
+  color: var(--cream);
+}
+
+.area-chart-line {
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  animation: zenChartDraw 950ms cubic-bezier(0.22, 1, 0.36, 1) 120ms forwards;
+}
+
+.area-chart-dot {
+  cursor: pointer;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 160ms ease, fill 160ms ease;
+}
+
+.area-chart-dot:hover {
+  transform: scale(1.45);
+  fill: var(--black);
+}
+
+.chart-tooltip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: var(--black);
+  color: var(--white);
+  padding: 0.4rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, -115%);
+  transition: opacity 140ms ease, transform 140ms ease;
+  white-space: nowrap;
+  z-index: 10;
+  box-shadow: var(--shadow-md);
+}
+
+.chart-tooltip.is-visible {
+  opacity: 1;
+}
+
+@keyframes zenChartDraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (max-width: 1100px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .admin-split-grid,
+  .admin-crud-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .admin-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .admin-mobile-toggle {
+    display: inline-flex;
+  }
+
+  .admin-sidebar {
+    display: none;
+  }
+
+  .admin-sidebar.is-open {
+    display: flex;
+  }
+}
+
+@media (max-width: 520px) {
+  .stats-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
